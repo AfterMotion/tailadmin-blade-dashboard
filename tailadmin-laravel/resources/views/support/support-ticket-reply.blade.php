@@ -4,11 +4,337 @@
 @section('title', 'Ticket Reply')
 
 @section('content')
-<div class="mb-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-    <h2 class="text-title-md2 font-semibold text-black dark:text-white">Ticket Reply</h2>
-    <nav><ol class="flex items-center gap-2"><li><a class="font-medium" href="{{ route('dashboard') }}">Dashboard</a></li><li class="font-medium text-brand-500">/ Ticket Reply</li></ol></nav>
-</div>
-<div class="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-800 dark:bg-white/[0.03]">
-    <p class="text-gray-500 dark:text-gray-400">This is the <strong>Ticket Reply</strong> page. Build your content here.</p>
-</div>
+
+    <div class="mx-auto max-w-(--breakpoint-2xl) p-4 pb-20 md:p-6 md:pb-6">
+        <!-- Breadcrumb Start -->
+        <div x-data="{ pageName: `Ticket Reply` }">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-6">
+                <h2 class="text-xl font-semibold text-gray-800 dark:text-white/90" x-text="pageName"></h2>
+                <nav>
+                    <ol class="flex items-center gap-1.5">
+                        <li>
+                            <a class="inline-flex items-center gap-1.5 text-sm text-gray-500 dark:text-gray-400"
+                                href="index.html">
+                                Home
+                                <svg class="stroke-current" width="17" height="16" viewBox="0 0 17 16" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M6.0765 12.667L10.2432 8.50033L6.0765 4.33366" stroke=""
+                                        stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="text-sm text-gray-800 dark:text-white/90" x-text="pageName"></li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+        <!-- Breadcrumb End -->
+
+        <!-- Content Start -->
+        <div class="overflow-hidden xl:h-[calc(100vh-180px)]">
+            <div class="grid h-full grid-cols-1 gap-5 xl:grid-cols-12">
+                <!-- Left -->
+                <div class="xl:col-span-8 2xl:col-span-9">
+                    <div class="rounded-2xl border border-gray-200 bg-white dark:border-gray-800 dark:bg-white/[0.03]">
+                        <!-- Header -->
+                        <div
+                            class="flex flex-col justify-between gap-5 border-b border-gray-200 px-5 py-4 sm:flex-row sm:items-center dark:border-gray-800">
+                            <div>
+                                <h3 class="text-lg font-medium text-gray-800 dark:text-white/90">
+                                    Ticket #346520 - Sidebar not responsive on mobile
+                                </h3>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">
+                                    Mon, 3:20 PM (2 days ago)
+                                </p>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <p class="text-sm text-gray-500 dark:text-gray-400">
+                                    4 of 120
+                                </p>
+                                <div class="flex items-center gap-2">
+                                    <button
+                                        class="flex h-8 w-8 items-center justify-center rounded-lg border border-gray-200 bg-white text-gray-500 hover:bg-gray-50 dark:border-gray-800 dark:bg-white/[0.03] dark:text-gray-400 dark:hover:bg-gray-900 dark:hover:text-white/90">
+                                        <svg class="stroke-current" width="20" height="20" viewBox="0 0 20 20"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M12.7083 5L7.5 10.2083L12.7083 15.4167" stroke=""
+                                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+                                    </button>
+                                    <button
+                                        class="flex h-8 w-8 items-center justify-center rounded-lg border border-gray-200 bg-white text-gray-500 hover:bg-gray-50 dark:border-gray-800 dark:bg-white/[0.03] dark:text-gray-400 dark:hover:bg-gray-900 dark:hover:text-white/90">
+                                        <svg class="stroke-current" width="20" height="20" viewBox="0 0 20 20"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M7.29167 15.8335L12.5 10.6252L7.29167 5.41683" stroke=""
+                                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="relative px-6 py-7">
+                            <div
+                                class="custom-scrollbar h-[calc(58vh-162px)] space-y-7 divide-y divide-gray-200 overflow-y-auto pr-2 dark:divide-gray-800">
+                                <article>
+                                    <div class="mb-6 flex items-center justify-between">
+                                        <div class="flex items-center gap-3">
+                                            <img src="src/images/support/user-1.jpg" class="h-10 w-10 shrink-0 rounded-full"
+                                                alt="" />
+                                            <div>
+                                                <p class="text-sm font-medium text-gray-800 dark:text-white/90">
+                                                    John Doe
+                                                </p>
+                                                <p class="text-xs text-gray-500 dark:text-gray-400">
+                                                    <a href="cdn-cgi/l/email-protection.html" class="__cf_email__"
+                                                        data-cfemail="c9a3a1a6a7adaca5a0a789aea4a8a0a5e7aaa6a4">[email&#160;protected]</a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <p class="text-xs text-gray-500 dark:text-gray-400">
+                                                Mon, 3:20 PM (2 hrs ago)
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="pb-6">
+                                        <p class="text-sm text-gray-500 dark:text-gray-400">
+                                            Hi TailAdmin Team,
+                                        </p>
+                                        <p class="mb-5 text-sm text-gray-500 dark:text-gray-400">
+                                            I hope you're doing well.
+                                        </p>
+                                        <p class="text-sm text-gray-500 dark:text-gray-400">
+                                            I’m currently working on customizing the TailAdmin
+                                            dashboard and would like to add a new section
+                                            labeled “Reports.” Before I proceed, I wanted to
+                                            check if there’s any official guide or best
+                                            practice you recommend for adding custom pages
+                                            within the TailAdmin structure.
+                                        </p>
+                                    </div>
+                                </article>
+                                <article>
+                                    <div class="mb-6 flex items-center justify-between">
+                                        <div class="flex items-center gap-3">
+                                            <img src="src/images/support/user-2.jpg" class="h-10 w-10 shrink-0 rounded-full"
+                                                alt="" />
+                                            <div>
+                                                <p class="text-sm font-medium text-gray-800 dark:text-white/90">
+                                                    Musharof Chowdhury
+                                                </p>
+                                                <p class="text-xs text-gray-500 dark:text-gray-400">
+                                                    From - tailadmin support team
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <p class="text-xs text-gray-500 dark:text-gray-400">
+                                                Mon, 3:20 PM (2 hrs ago)
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="pb-6">
+                                        <p class="mb-5 text-sm text-gray-500 dark:text-gray-400">
+                                            Hi John D,
+                                        </p>
+                                        <p class="mb-5 text-sm text-gray-500 dark:text-gray-400">
+                                            Thanks for reaching out—and great to hear you're
+                                            customizing TailAdmin to fit your needs! Yes, you
+                                            can definitely add custom pages like a “Reports”
+                                            section, and it’s quite straightforward. Here’s a
+                                            quick guide to help you get started:
+                                        </p>
+                                        <p class="text-sm text-gray-500 dark:text-gray-400">
+                                            To include your new page in the sidebar:
+                                        </p>
+                                        <ul class="list-inside list-disc pl-2 text-sm text-gray-500 dark:text-gray-400">
+                                            <li>
+                                                To include your new page in the sidebar: Go to
+                                                the sidebar configuration file (sidebarData.ts
+                                                or similar)
+                                            </li>
+                                            <li>
+                                                Add a new entry with the label "Reports" and
+                                                route /reports
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </article>
+                                <article>
+                                    <div class="mb-6 flex items-center justify-between">
+                                        <div class="flex items-center gap-3">
+                                            <img src="src/images/support/user-1.jpg" class="h-10 w-10 shrink-0 rounded-full"
+                                                alt="" />
+                                            <div>
+                                                <p class="text-sm font-medium text-gray-800 dark:text-white/90">
+                                                    John Doe
+                                                </p>
+                                                <p class="text-xs text-gray-500 dark:text-gray-400">
+                                                    <a href="cdn-cgi/l/email-protection.html" class="__cf_email__"
+                                                        data-cfemail="e58f8d8a8b8180898c8ba58288848c89cb868a88">[email&#160;protected]</a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <p class="text-xs text-gray-500 dark:text-gray-400">
+                                                Mon, 3:20 PM (2 hrs ago)
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="pb-6">
+                                        <p class="text-sm text-gray-500 dark:text-gray-400">
+                                            Hi TailAdmin Team,
+                                        </p>
+                                        <p class="mb-5 text-sm text-gray-500 dark:text-gray-400">
+                                            I hope you're doing well.
+                                        </p>
+                                        <p class="text-sm text-gray-500 dark:text-gray-400">
+                                            I’m currently working on customizing the TailAdmin
+                                            dashboard and would like to add a new section
+                                            labeled “Reports.” Before I proceed, I wanted to
+                                            check if there’s any official guide or best
+                                            practice you recommend for adding custom pages
+                                            within the TailAdmin structure.
+                                        </p>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Fixed Input Wrapper -->
+                            <div class="pt-5">
+                                <!-- Container with max width -->
+                                <div
+                                    class="mx-auto max-h-[162px] w-full rounded-2xl border border-gray-200 shadow-xs dark:border-gray-800 dark:bg-gray-800">
+                                    <!-- Textarea -->
+                                    <textarea placeholder="Type your reply here..."
+                                        class="h-20 w-full resize-none border-none bg-transparent p-5 font-normal text-gray-800 outline-none placeholder:text-gray-400 focus:ring-0 dark:text-white"></textarea>
+
+                                    <!-- Bottom Section -->
+                                    <div class="flex items-center justify-between p-3">
+                                        <button
+                                            class="flex h-9 items-center gap-1.5 rounded-lg bg-transparent px-2 py-3 text-sm text-gray-500 hover:bg-gray-100 hover:text-gray-700 dark:text-gray-400 dark:hover:bg-gray-900 dark:hover:text-gray-300">
+                                            <!-- Attach Icon -->
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                                fill="none">
+                                                <path
+                                                    d="M14.4194 11.7679L15.4506 10.7367C17.1591 9.02811 17.1591 6.25802 15.4506 4.54947C13.742 2.84093 10.9719 2.84093 9.2634 4.54947L8.2322 5.58067M11.77 14.4172L10.7365 15.4507C9.02799 17.1592 6.2579 17.1592 4.54935 15.4507C2.84081 13.7422 2.84081 10.9721 4.54935 9.26352L5.58285 8.23002M11.7677 8.23232L8.2322 11.7679"
+                                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                            </svg>
+                                            Attach
+                                        </button>
+                                        <!-- Send Button -->
+                                        <button
+                                            class="bg-brand-500 hover:bg-brand-600 shadow-theme-xs inline-flex h-9 items-center justify-center rounded-lg px-4 py-3 text-sm font-medium text-white">
+                                            Reply
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Status -->
+                            <div class="mt-6 flex flex-wrap items-center gap-4">
+                                <span class="text-gray-500 dark:text-gray-400">Status:</span>
+                                <div x-data="{ selected: 'in-progress' }" class="flex items-center gap-4">
+                                    <!-- In-Progress -->
+                                    <label for="radioLabelOne"
+                                        class="flex cursor-pointer items-center text-sm font-medium text-gray-700 select-none dark:text-gray-400">
+                                        <div class="relative">
+                                            <input type="radio" id="radioLabelOne" value="in-progress"
+                                                x-model="selected" class="sr-only" />
+                                            <div :class="selected === 'in-progress' ? 'border-brand-500 bg-brand-500' :
+                                                'bg-transparent border-gray-300 dark:border-gray-700'"
+                                                class="hover:border-brand-500 dark:hover:border-brand-500 mr-3 flex h-4 w-4 items-center justify-center rounded-full border-[1.25px]">
+                                                <span class="h-1.5 w-1.5 rounded-full"
+                                                    :class="selected === 'in-progress' ? 'bg-white' :
+                                                        'bg-white dark:bg-[#171f2e]'"></span>
+                                            </div>
+                                        </div>
+                                        In-Progress
+                                    </label>
+
+                                    <!-- Solved -->
+                                    <label for="radioLabelTwo"
+                                        class="flex cursor-pointer items-center text-sm font-medium text-gray-700 select-none dark:text-gray-400">
+                                        <div class="relative">
+                                            <input type="radio" id="radioLabelTwo" value="solved" x-model="selected"
+                                                class="sr-only" />
+                                            <div :class="selected === 'solved' ? 'border-brand-500 bg-brand-500' :
+                                                'bg-transparent border-gray-300 dark:border-gray-700'"
+                                                class="hover:border-brand-500 dark:hover:border-brand-500 mr-3 flex h-4 w-4 items-center justify-center rounded-full border-[1.25px]">
+                                                <span class="h-1.5 w-1.5 rounded-full"
+                                                    :class="selected === 'solved' ? 'bg-white' : 'bg-white dark:bg-[#171f2e]'"></span>
+                                            </div>
+                                        </div>
+                                        Solved
+                                    </label>
+
+                                    <!-- On-Hold -->
+                                    <label for="radioLabelThree"
+                                        class="flex cursor-pointer items-center text-sm font-medium text-gray-700 select-none dark:text-gray-400">
+                                        <div class="relative">
+                                            <input type="radio" id="radioLabelThree" value="on-hold"
+                                                x-model="selected" class="sr-only" />
+                                            <div :class="selected === 'on-hold' ? 'border-brand-500 bg-brand-500' :
+                                                'bg-transparent border-gray-300 dark:border-gray-700'"
+                                                class="hover:border-brand-500 dark:hover:border-brand-500 mr-3 flex h-4 w-4 items-center justify-center rounded-full border-[1.25px]">
+                                                <span class="h-1.5 w-1.5 rounded-full"
+                                                    :class="selected === 'on-hold' ? 'bg-white' : 'bg-white dark:bg-[#171f2e]'"></span>
+                                            </div>
+                                        </div>
+                                        On-Hold
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right -->
+                <div class="xl:col-span-4 2xl:col-span-3">
+                    <div class="rounded-2xl border border-gray-200 bg-white dark:border-gray-800 dark:bg-white/[0.03]">
+                        <div class="border-b border-gray-200 px-6 py-5 dark:border-gray-800">
+                            <h3 class="text-lg font-medium text-gray-800 dark:text-white/90">
+                                Ticket Details
+                            </h3>
+                        </div>
+                        <ul class="divide-y divide-gray-100 px-6 py-3 dark:divide-gray-800">
+                            <li class="grid grid-cols-2 gap-5 py-2.5">
+                                <span class="text-sm text-gray-500 dark:text-gray-400">Customer</span>
+                                <span class="text-gray-700 dark:text-gray-400">John Doe</span>
+                            </li>
+                            <li class="grid grid-cols-2 gap-5 py-2.5">
+                                <span class="text-sm text-gray-500 dark:text-gray-400">Email</span>
+                                <span class="text-sm break-words text-gray-700 dark:text-gray-400"><a
+                                        href="cdn-cgi/l/email-protection.html" class="__cf_email__"
+                                        data-cfemail="8fe5e7e0e1ebeae3e6e1cfe8e2eee6e3a1ece0e2">[email&#160;protected]</a></span>
+                            </li>
+                            <li class="grid grid-cols-2 gap-5 py-2.5">
+                                <span class="text-sm text-gray-500 dark:text-gray-400">Ticket ID
+                                </span>
+                                <span class="text-sm text-gray-700 dark:text-gray-400">#346520</span>
+                            </li>
+                            <li class="grid grid-cols-2 gap-5 py-2.5">
+                                <span class="text-sm text-gray-500 dark:text-gray-400">Category</span>
+                                <span class="text-sm text-gray-700 dark:text-gray-400">General Support</span>
+                            </li>
+                            <li class="grid grid-cols-2 gap-5 py-2.5">
+                                <span class="text-sm text-gray-500 dark:text-gray-400">Created</span>
+                                <span class="text-sm text-gray-700 dark:text-gray-400">Dec 20, 2028</span>
+                            </li>
+                            <li class="grid grid-cols-2 gap-5 py-2.5">
+                                <span class="text-sm text-gray-500 dark:text-gray-400">Status</span>
+                                <div>
+                                    <span
+                                        class="bg-blue-light-50 dark:bg-blue-light-500/15 dark:text-blue-light-500 text-theme-xs text-blue-light-500 inline-block rounded-full px-2 py-0.5 font-medium">In
+                                        Progress</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Content End -->
+    </div>
 @endsection

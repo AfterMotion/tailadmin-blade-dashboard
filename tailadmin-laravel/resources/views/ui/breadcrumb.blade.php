@@ -4,11 +4,301 @@
 @section('title', 'Breadcrumb')
 
 @section('content')
-<div class="mb-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-    <h2 class="text-title-md2 font-semibold text-black dark:text-white">Breadcrumb</h2>
-    <nav><ol class="flex items-center gap-2"><li><a class="font-medium" href="{{ route('dashboard') }}">Dashboard</a></li><li class="font-medium text-brand-500">/ Breadcrumb</li></ol></nav>
-</div>
-<div class="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-800 dark:bg-white/[0.03]">
-    <p class="text-gray-500 dark:text-gray-400">This is the <strong>Breadcrumb</strong> page. Build your content here.</p>
-</div>
+
+    <div class="mx-auto max-w-(--breakpoint-2xl) p-4 pb-20 md:p-6 md:pb-6">
+        <!-- Breadcrumb Start -->
+        <div x-data="{ pageName: `Breadcrumb` }">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-6">
+                <h2 class="text-xl font-semibold text-gray-800 dark:text-white/90" x-text="pageName"></h2>
+                <nav>
+                    <ol class="flex items-center gap-1.5">
+                        <li>
+                            <a class="inline-flex items-center gap-1.5 text-sm text-gray-500 dark:text-gray-400"
+                                href="index.html">
+                                Home
+                                <svg class="stroke-current" width="17" height="16" viewBox="0 0 17 16" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M6.0765 12.667L10.2432 8.50033L6.0765 4.33366" stroke=""
+                                        stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="text-sm text-gray-800 dark:text-white/90" x-text="pageName"></li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+        <!-- Breadcrumb End -->
+
+        <div class="space-y-5 sm:space-y-6">
+            <div class="rounded-2xl border border-gray-200 bg-white dark:border-gray-800 dark:bg-white/[0.03]">
+                <div class="px-6 py-5">
+                    <h3 class="text-base font-medium text-gray-800 dark:text-white/90">
+                        Default Breadcrumb
+                    </h3>
+                </div>
+                <div class="border-t border-gray-100 p-6 dark:border-gray-800">
+                    <div class="space-y-5">
+                        <!--  Breadcrumb item-->
+                        <div>
+                            <nav>
+                                <ol class="flex flex-wrap items-center gap-1.5">
+                                    <li>
+                                        <a class="flex items-center gap-1.5 text-sm text-gray-500 hover:text-brand-500 dark:text-gray-400 dark:hover:text-brand-400"
+                                            href="index.html">
+                                            Home
+                                        </a>
+                                    </li>
+                                    <li class="flex items-center gap-1.5 text-sm text-gray-800 dark:text-white/90">
+                                        <span> / </span>
+
+                                        <span> Ui Kits </span>
+                                    </li>
+                                </ol>
+                            </nav>
+                        </div>
+
+                        <!--  Breadcrumb item-->
+                        <div>
+                            <nav>
+                                <ol class="flex flex-wrap items-center gap-1.5">
+                                    <li>
+                                        <a class="flex items-center gap-1.5 text-sm text-gray-500 hover:text-brand-500 dark:text-gray-400 dark:hover:text-brand-400"
+                                            href="index.html">
+                                            Home
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="flex items-center gap-1.5 text-sm text-gray-500 hover:text-brand-500 dark:text-gray-400 dark:hover:text-brand-400"
+                                            href="#">
+                                            <span> / </span>
+
+                                            <span> Ui Kits </span>
+                                        </a>
+                                    </li>
+
+                                    <li class="flex items-center gap-1.5 text-sm text-gray-800 dark:text-white/90">
+                                        <span class="text-gray-500 dark:text-gray-400"> / </span>
+
+                                        <span> Avatar </span>
+                                    </li>
+                                </ol>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rounded-2xl border border-gray-200 bg-white dark:border-gray-800 dark:bg-white/[0.03]">
+                <div class="px-6 py-5">
+                    <h3 class="text-base font-medium text-gray-800 dark:text-white/90">
+                        With Icons Breadcrumb
+                    </h3>
+                </div>
+                <div class="border-t border-gray-100 p-6 dark:border-gray-800">
+                    <div class="space-y-5">
+                        <!--  Breadcrumb item-->
+                        <div>
+                            <nav>
+                                <ol class="flex flex-wrap items-center gap-1.5">
+                                    <li>
+                                        <a class="flex items-center gap-1 text-sm text-gray-500 hover:text-brand-500 dark:text-gray-400 dark:hover:text-brand-400"
+                                            href="index.html">
+                                            <svg class="fill-current" width="16" height="16" viewBox="0 0 16 16"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                                    d="M7.48994 3.61404C7.79216 3.38738 8.20771 3.38738 8.50993 3.61404L12.3433 6.48904C12.5573 6.64957 12.6833 6.9015 12.6833 7.16904V11.8333C12.6833 12.3028 12.3027 12.6833 11.8333 12.6833H8.64993V10.8333C8.64993 10.4744 8.35892 10.1833 7.99993 10.1833C7.64095 10.1833 7.34993 10.4744 7.34993 10.8333V12.6833H4.1666C3.69716 12.6833 3.3166 12.3028 3.3166 11.8333V7.16904C3.3166 6.9015 3.44257 6.64957 3.6566 6.48904L7.48994 3.61404ZM7.99478 13.9833H4.1666C2.97919 13.9833 2.0166 13.0207 2.0166 11.8333V7.16904C2.0166 6.49231 2.33522 5.85508 2.8766 5.44904L6.70994 2.57404C7.47438 2.00071 8.52549 2.00071 9.28993 2.57404L13.1233 5.44904C13.6647 5.85508 13.9833 6.49232 13.9833 7.16904V11.8333C13.9833 13.0207 13.0207 13.9833 11.8333 13.9833H8.00509C8.00337 13.9833 8.00166 13.9833 7.99993 13.9833C7.99821 13.9833 7.9965 13.9833 7.99478 13.9833Z"
+                                                    fill="" />
+                                            </svg>
+
+                                            Home
+                                        </a>
+                                    </li>
+                                    <li class="flex items-center gap-1.5 text-sm text-gray-800 dark:text-white/90">
+                                        <span> / </span>
+
+                                        <span> Ui Kits </span>
+                                    </li>
+                                </ol>
+                            </nav>
+                        </div>
+
+                        <!--  Breadcrumb item-->
+                        <div>
+                            <nav>
+                                <ol class="flex flex-wrap items-center gap-1.5">
+                                    <li>
+                                        <a class="flex items-center gap-1 text-sm text-gray-500 hover:text-brand-500 dark:text-gray-400 dark:hover:text-brand-400"
+                                            href="index.html">
+                                            <svg class="fill-current" width="16" height="16" viewBox="0 0 16 16"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                                    d="M7.48994 3.61404C7.79216 3.38738 8.20771 3.38738 8.50993 3.61404L12.3433 6.48904C12.5573 6.64957 12.6833 6.9015 12.6833 7.16904V11.8333C12.6833 12.3028 12.3027 12.6833 11.8333 12.6833H8.64993V10.8333C8.64993 10.4744 8.35892 10.1833 7.99993 10.1833C7.64095 10.1833 7.34993 10.4744 7.34993 10.8333V12.6833H4.1666C3.69716 12.6833 3.3166 12.3028 3.3166 11.8333V7.16904C3.3166 6.9015 3.44257 6.64957 3.6566 6.48904L7.48994 3.61404ZM7.99478 13.9833H4.1666C2.97919 13.9833 2.0166 13.0207 2.0166 11.8333V7.16904C2.0166 6.49231 2.33522 5.85508 2.8766 5.44904L6.70994 2.57404C7.47438 2.00071 8.52549 2.00071 9.28993 2.57404L13.1233 5.44904C13.6647 5.85508 13.9833 6.49232 13.9833 7.16904V11.8333C13.9833 13.0207 13.0207 13.9833 11.8333 13.9833H8.00509C8.00337 13.9833 8.00166 13.9833 7.99993 13.9833C7.99821 13.9833 7.9965 13.9833 7.99478 13.9833Z"
+                                                    fill="" />
+                                            </svg>
+
+                                            Home
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="flex items-center gap-1.5 text-sm text-gray-500 hover:text-brand-500 dark:text-gray-400 dark:hover:text-brand-400"
+                                            href="#">
+                                            <span> / </span>
+
+                                            <span> Ui Kits </span>
+                                        </a>
+                                    </li>
+
+                                    <li class="flex items-center gap-1.5 text-sm text-gray-800 dark:text-white/90">
+                                        <span class="text-gray-500 dark:text-gray-400"> / </span>
+
+                                        <span> Avatar </span>
+                                    </li>
+                                </ol>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rounded-2xl border border-gray-200 bg-white dark:border-gray-800 dark:bg-white/[0.03]">
+                <div class="px-6 py-5">
+                    <h3 class="text-base font-medium text-gray-800 dark:text-white/90">
+                        Divider Breadcrumb
+                    </h3>
+                </div>
+                <div class="border-t border-gray-100 p-6 dark:border-gray-800">
+                    <div class="space-y-5">
+                        <!--  Breadcrumb item-->
+                        <div>
+                            <nav>
+                                <ol class="flex flex-wrap items-center gap-1.5">
+                                    <li>
+                                        <a class="flex items-center gap-1.5 text-sm text-gray-500 hover:text-brand-500 dark:text-gray-400 dark:hover:text-brand-400"
+                                            href="index.html">
+                                            Home
+                                        </a>
+                                    </li>
+                                    <li class="flex items-center gap-1.5 text-sm text-gray-800 dark:text-white/90">
+                                        <span class="text-gray-500 dark:text-gray-400">
+                                            <svg class="stroke-current" width="16" height="16" viewBox="0 0 16 16"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M5.83333 12.6665L10 8.49984L5.83333 4.33317" stroke=""
+                                                    stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+                                            </svg>
+                                        </span>
+
+                                        <span> Ui Kits </span>
+                                    </li>
+                                </ol>
+                            </nav>
+                        </div>
+
+                        <!--  Breadcrumb item-->
+                        <div>
+                            <nav>
+                                <ol class="flex flex-wrap items-center gap-1.5">
+                                    <li>
+                                        <a class="flex items-center gap-1.5 text-sm text-gray-500 hover:text-brand-500 dark:text-gray-400 dark:hover:text-brand-400"
+                                            href="index.html">
+                                            Home
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="flex items-center gap-1.5 text-sm text-gray-500 hover:text-brand-500 dark:text-gray-400 dark:hover:text-brand-400"
+                                            href="#">
+                                            <span>
+                                                <svg class="stroke-current" width="16" height="16"
+                                                    viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M5.83333 12.6665L10 8.49984L5.83333 4.33317" stroke=""
+                                                        stroke-width="1.2" stroke-linecap="round"
+                                                        stroke-linejoin="round" />
+                                                </svg>
+                                            </span>
+
+                                            <span> Ui Kits </span>
+                                        </a>
+                                    </li>
+
+                                    <li class="flex items-center gap-1.5 text-sm text-gray-800 dark:text-white/90">
+                                        <span class="text-gray-500 dark:text-gray-400">
+                                            <svg class="stroke-current" width="16" height="16"
+                                                viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M5.83333 12.6665L10 8.49984L5.83333 4.33317" stroke=""
+                                                    stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+                                            </svg>
+                                        </span>
+
+                                        <span> Button </span>
+                                    </li>
+                                </ol>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rounded-2xl border border-gray-200 bg-white dark:border-gray-800 dark:bg-white/[0.03]">
+                <div class="px-6 py-5">
+                    <h3 class="text-base font-medium text-gray-800 dark:text-white/90">
+                        Dotted Divider Breadcrumb
+                    </h3>
+                </div>
+                <div class="border-t border-gray-100 p-6 dark:border-gray-800">
+                    <div class="space-y-5">
+                        <!--  Breadcrumb item-->
+                        <div>
+                            <nav>
+                                <ol class="flex flex-wrap items-center gap-2">
+                                    <li>
+                                        <a class="flex items-center gap-2 text-sm text-gray-500 hover:text-brand-500 dark:text-gray-400 dark:hover:text-brand-400"
+                                            href="index.html">
+                                            Home
+                                        </a>
+                                    </li>
+                                    <li class="flex items-center gap-2 text-sm text-gray-800 dark:text-white/90">
+                                        <span class="block h-1 w-1 rounded-full bg-gray-400"> </span>
+
+                                        <span> Ui Kits </span>
+                                    </li>
+                                </ol>
+                            </nav>
+                        </div>
+
+                        <!--  Breadcrumb item-->
+                        <div>
+                            <nav>
+                                <ol class="flex flex-wrap items-center gap-2">
+                                    <li>
+                                        <a class="flex items-center gap-2 text-sm text-gray-500 hover:text-brand-500 dark:text-gray-400 dark:hover:text-brand-400"
+                                            href="index.html">
+                                            Home
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="flex items-center gap-2 text-sm text-gray-500 hover:text-brand-500 dark:text-gray-400 dark:hover:text-brand-400"
+                                            href="#">
+                                            <span class="block h-1 w-1 rounded-full bg-gray-400"> </span>
+
+                                            <span> Ui Kits </span>
+                                        </a>
+                                    </li>
+
+                                    <li class="flex items-center gap-2 text-sm text-gray-800 dark:text-white/90">
+                                        <span class="block h-1 w-1 rounded-full bg-gray-400"> </span>
+
+                                        <span> Button </span>
+                                    </li>
+                                </ol>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 @endsection
