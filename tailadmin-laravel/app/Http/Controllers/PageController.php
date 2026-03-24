@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use Inertia\Inertia;
 
 class PageController extends Controller
 {
@@ -247,4 +248,81 @@ class PageController extends Controller
     {
         return view('ai.video-generator');
     }
+
+    // ─────────────────────────────────────────────────────
+    // Inertia/Vue methods — mirror of all Blade methods above
+    // ─────────────────────────────────────────────────────
+
+    public function vueCalendar()          { return Inertia::render('Vue/Calendar'); }
+    public function vueProfile()           { return Inertia::render('Vue/Profile'); }
+    public function vueChat()              { return Inertia::render('Vue/PagesGroup/Chat'); }
+    public function vueInbox()             { return Inertia::render('Vue/PagesGroup/Inbox'); }
+    public function vueInboxDetails()      { return Inertia::render('Vue/PagesGroup/InboxDetails'); }
+    public function vueBlank()             { return Inertia::render('Vue/PagesGroup/Blank'); }
+    public function vueFaq()               { return Inertia::render('Vue/PagesGroup/FAQ'); }
+    public function vuePricing()           { return Inertia::render('Vue/PagesGroup/Pricing'); }
+    public function vueFileManager()       { return Inertia::render('Vue/PagesGroup/FileManager'); }
+    public function vueNotifications()     { return Inertia::render('Vue/PagesGroup/PageNotifications'); }
+    public function vueIntegrations()      { return Inertia::render('Vue/PagesGroup/Integrations'); }
+    public function vueApiKeys()           { return Inertia::render('Vue/PagesGroup/ApiKeys'); }
+
+    // E-commerce
+    public function vueProducts()          { return Inertia::render('Vue/Ecommerce/Products'); }
+    public function vueAddProduct()        { return Inertia::render('Vue/Ecommerce/AddProduct'); }
+    public function vueBilling()           { return Inertia::render('Vue/Ecommerce/Billing'); }
+    public function vueInvoices()          { return Inertia::render('Vue/Ecommerce/Invoices'); }
+    public function vueSingleInvoice()     { return Inertia::render('Vue/Ecommerce/SingleInvoice'); }
+    public function vueCreateInvoice()     { return Inertia::render('Vue/Ecommerce/CreateInvoice'); }
+    public function vueTransactions()      { return Inertia::render('Vue/Ecommerce/Transactions'); }
+    public function vueSingleTransaction() { return Inertia::render('Vue/Ecommerce/SingleTransaction'); }
+
+    // Tasks
+    public function vueTaskList()          { return Inertia::render('Vue/Tasks/TaskList'); }
+    public function vueTaskKanban()        { return Inertia::render('Vue/Tasks/TaskKanban'); }
+
+    // Forms
+    public function vueFormElements()      { return Inertia::render('Vue/Forms/FormElements'); }
+    public function vueFormLayout()        { return Inertia::render('Vue/Forms/FormLayout'); }
+
+    // Tables
+    public function vueBasicTables()       { return Inertia::render('Vue/Tables/BasicTables'); }
+    public function vueDataTables()        { return Inertia::render('Vue/Tables/DataTables'); }
+
+    // Charts
+    public function vueLineChart()         { return Inertia::render('Vue/Charts/LineChart'); }
+    public function vueBarChart()          { return Inertia::render('Vue/Charts/BarChart'); }
+    public function vuePieChart()          { return Inertia::render('Vue/Charts/PieChart'); }
+
+    // UI Elements
+    public function vueAlerts()           { return Inertia::render('Vue/UI/Alerts'); }
+    public function vueAvatars()          { return Inertia::render('Vue/UI/Avatars'); }
+    public function vueBadge()            { return Inertia::render('Vue/UI/Badge'); }
+    public function vueBreadcrumb()       { return Inertia::render('Vue/UI/Breadcrumb'); }
+    public function vueButtons()          { return Inertia::render('Vue/UI/Buttons'); }
+    public function vueButtonsGroup()     { return Inertia::render('Vue/UI/ButtonsGroup'); }
+    public function vueCards()            { return Inertia::render('Vue/UI/Cards'); }
+    public function vueCarousel()         { return Inertia::render('Vue/UI/Carousel'); }
+    public function vueDropdowns()        { return Inertia::render('Vue/UI/Dropdowns'); }
+    public function vueImages()           { return Inertia::render('Vue/UI/Images'); }
+    public function vueList()             { return Inertia::render('Vue/UI/List'); }
+    public function vueModals()           { return Inertia::render('Vue/UI/Modals'); }
+    public function vueUiNotifications()  { return Inertia::render('Vue/UI/Notifications'); }
+    public function vuePagination()       { return Inertia::render('Vue/UI/Pagination'); }
+    public function vuePopovers()         { return Inertia::render('Vue/UI/Popovers'); }
+    public function vueProgress()         { return Inertia::render('Vue/UI/Progress'); }
+    public function vueRibbons()          { return Inertia::render('Vue/UI/Ribbons'); }
+    public function vueSpinners()         { return Inertia::render('Vue/UI/Spinners'); }
+    public function vueTabs()             { return Inertia::render('Vue/UI/Tabs'); }
+    public function vueTooltips()         { return Inertia::render('Vue/UI/Tooltips'); }
+    public function vueVideos()           { return Inertia::render('Vue/UI/Videos'); }
+
+    // Support
+    public function vueSupportTickets()      { return Inertia::render('Vue/Support/SupportTickets'); }
+    public function vueSupportTicketReply()  { return Inertia::render('Vue/Support/SupportTicketReply'); }
+
+    // AI
+    public function vueTextGenerator()    { return Inertia::render('Vue/AI/TextGenerator'); }
+    public function vueImageGenerator()   { return Inertia::render('Vue/AI/ImageGenerator'); }
+    public function vueCodeGenerator()    { return Inertia::render('Vue/AI/CodeGenerator'); }
+    public function vueVideoGenerator()   { return Inertia::render('Vue/AI/VideoGenerator'); }
 }

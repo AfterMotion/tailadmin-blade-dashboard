@@ -1,0 +1,14 @@
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="{{ asset('style.css') }}" rel="stylesheet">
+        @routes
+        @vite(['resources/css/app.css', 'resources/js/app.js'])
+        @inertiaHead
+    </head>
+    <body>
+        @inertia
+        <script defer src="{{ asset('bundle.js') }}"></script>
+    </body>
+</html>
