@@ -38,7 +38,7 @@
                 <div class="mb-6 flex justify-start">
                   <div class="max-w-3xl">
                     <div class="relative rounded-xl">
-                      <img src="src/images/ai/img-lg.png" class="w-full rounded-xl" alt="" />
+                      <img src="{{ asset('src/images/ai/img-lg.png') }}" class="w-full rounded-xl" alt="" />
                     </div>
                     <div class="mt-3">
                       <button
@@ -75,7 +75,7 @@
                   <div class="max-w-3xl">
                     <div class="grid grid-cols-2 gap-3.5">
                       <div class="relative">
-                        <img src="src/images/ai/img-md-1.png" class="w-full rounded-xl" alt="" />
+                        <img src="{{ asset('src/images/ai/img-md-1.png') }}" class="w-full rounded-xl" alt="" />
                         <button
                           class="mt-3 flex h-8 items-center gap-1 rounded-full border border-gray-100 bg-white px-3 py-1.5 text-xs font-medium text-gray-500 hover:text-gray-700 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-400 dark:hover:text-gray-300">
                           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"
@@ -88,7 +88,7 @@
                         </button>
                       </div>
                       <div class="relative">
-                        <img src="src/images/ai/img-md-2.png" class="w-full rounded-xl" alt="" />
+                        <img src="{{ asset('src/images/ai/img-md-2.png') }}" class="w-full rounded-xl" alt="" />
                         <button
                           class="mt-3 flex h-8 items-center gap-1 rounded-full border border-gray-100 bg-white px-3 py-1.5 text-xs font-medium text-gray-500 hover:text-gray-700 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-400 dark:hover:text-gray-300">
                           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"

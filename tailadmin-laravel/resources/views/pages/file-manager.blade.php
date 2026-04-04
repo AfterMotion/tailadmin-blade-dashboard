@@ -652,9 +652,9 @@
                                 <div class="col-span-3 flex items-center">
                                     <div class="flex w-full items-center gap-2 text-sm text-gray-700 dark:text-gray-400">
                                         <div>
-                                            <img src="src/images/icons/file-video.svg" alt="icon"
+                                            <img src="{{ asset('src/images/icons/file-video.svg') }}" alt="icon"
                                                 class="dark:hidden" />
-                                            <img src="src/images/icons/file-video-dark.svg" alt="icon"
+                                            <img src="{{ asset('src/images/icons/file-video-dark.svg') }}" alt="icon"
                                                 class="hidden dark:block" />
                                         </div>
 
@@ -702,9 +702,9 @@
                                 <div class="col-span-3 flex items-center">
                                     <div class="flex w-full items-center gap-2 text-sm text-gray-700 dark:text-gray-400">
                                         <div>
-                                            <img src="src/images/icons/file-image.svg" alt="icon"
+                                            <img src="{{ asset('src/images/icons/file-image.svg') }}" alt="icon"
                                                 class="dark:hidden" />
-                                            <img src="src/images/icons/file-image-dark.svg" alt="icon"
+                                            <img src="{{ asset('src/images/icons/file-image-dark.svg') }}" alt="icon"
                                                 class="hidden dark:block" />
                                         </div>
 
@@ -752,9 +752,9 @@
                                 <div class="col-span-3 flex items-center">
                                     <div class="flex w-full items-center gap-2 text-sm text-gray-700 dark:text-gray-400">
                                         <div>
-                                            <img src="src/images/icons/file-pdf.svg" alt="icon"
+                                            <img src="{{ asset('src/images/icons/file-pdf.svg') }}" alt="icon"
                                                 class="dark:hidden" />
-                                            <img src="src/images/icons/file-pdf-dark.svg" alt="icon"
+                                            <img src="{{ asset('src/images/icons/file-pdf-dark.svg') }}" alt="icon"
                                                 class="hidden dark:block" />
                                         </div>
 
@@ -802,9 +802,9 @@
                                 <div class="col-span-3 flex items-center">
                                     <div class="flex w-full items-center gap-2 text-sm text-gray-700 dark:text-gray-400">
                                         <div>
-                                            <img src="src/images/icons/file-video.svg" alt="icon"
+                                            <img src="{{ asset('src/images/icons/file-video.svg') }}" alt="icon"
                                                 class="dark:hidden" />
-                                            <img src="src/images/icons/file-video-dark.svg" alt="icon"
+                                            <img src="{{ asset('src/images/icons/file-video-dark.svg') }}" alt="icon"
                                                 class="hidden dark:block" />
                                         </div>
 
@@ -852,9 +852,9 @@
                                 <div class="col-span-3 flex items-center">
                                     <div class="flex w-full items-center gap-2 text-sm text-gray-700 dark:text-gray-400">
                                         <div>
-                                            <img src="src/images/icons/file-image.svg" alt="icon"
+                                            <img src="{{ asset('src/images/icons/file-image.svg') }}" alt="icon"
                                                 class="dark:hidden" />
-                                            <img src="src/images/icons/file-image-dark.svg" alt="icon"
+                                            <img src="{{ asset('src/images/icons/file-image-dark.svg') }}" alt="icon"
                                                 class="hidden dark:block" />
                                         </div>
 
@@ -902,9 +902,9 @@
                                 <div class="col-span-3 flex items-center">
                                     <div class="flex w-full items-center gap-2 text-sm text-gray-700 dark:text-gray-400">
                                         <div>
-                                            <img src="src/images/icons/file-pdf.svg" alt="icon"
+                                            <img src="{{ asset('src/images/icons/file-pdf.svg') }}" alt="icon"
                                                 class="dark:hidden" />
-                                            <img src="src/images/icons/file-pdf-dark.svg" alt="icon"
+                                            <img src="{{ asset('src/images/icons/file-pdf-dark.svg') }}" alt="icon"
                                                 class="hidden dark:block" />
                                         </div>
 
@@ -952,9 +952,9 @@
                                 <div class="col-span-3 flex items-center">
                                     <div class="flex w-full items-center gap-2 text-sm text-gray-700 dark:text-gray-400">
                                         <div>
-                                            <img src="src/images/icons/file-video.svg" alt="icon"
+                                            <img src="{{ asset('src/images/icons/file-video.svg') }}" alt="icon"
                                                 class="dark:hidden" />
-                                            <img src="src/images/icons/file-video-dark.svg" alt="icon"
+                                            <img src="{{ asset('src/images/icons/file-video-dark.svg') }}" alt="icon"
                                                 class="hidden dark:block" />
                                         </div>
 

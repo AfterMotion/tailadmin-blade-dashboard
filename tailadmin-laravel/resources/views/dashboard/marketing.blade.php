@@ -220,7 +220,7 @@
                         <td class="py-3" colspan="1">
                           <div class="flex items-center gap-[18px]">
                             <div class="w-10 h-10 overflow-hidden rounded-full">
-                              <img src="src/images/user/user-01.jpg" alt="user" />
+                              <img src="{{ asset('src/images/user/user-01.jpg') }}" alt="user" />
                             </div>
                             <div>
                               <p class="text-gray-700 text-theme-sm dark:text-gray-400">
@@ -232,7 +232,7 @@
                         <td class="py-3">
                           <div class="flex items-center w-full gap-5">
                             <div class="w-full max-w-8">
-                              <img src="src/images/brand/brand-01.svg" alt="brand" />
+                              <img src="{{ asset('src/images/brand/brand-01.svg') }}" alt="brand" />
                             </div>
                             <div class="truncate">
                               <p class="text-theme-sm mb-0.5 truncate font-medium text-gray-700 dark:text-gray-400">
@@ -255,7 +255,7 @@
                         <td class="py-3" colspan="1">
                           <div class="flex items-center gap-[18px]">
                             <div class="w-10 h-10 overflow-hidden rounded-full">
-                              <img src="src/images/user/user-02.jpg" alt="user" />
+                              <img src="{{ asset('src/images/user/user-02.jpg') }}" alt="user" />
                             </div>
                             <div>
                               <p class="text-gray-700 text-theme-sm dark:text-gray-400">
@@ -267,7 +267,7 @@
                         <td class="py-3">
                           <div class="flex items-center w-full gap-5">
                             <div class="w-full max-w-8">
-                              <img src="src/images/brand/brand-02.svg" alt="brand" />
+                              <img src="{{ asset('src/images/brand/brand-02.svg') }}" alt="brand" />
                             </div>
                             <div class="truncate">
                               <p class="text-theme-sm mb-0.5 truncate font-medium text-gray-700 dark:text-gray-400">
@@ -290,7 +290,7 @@
                         <td class="py-3" colspan="1">
                           <div class="flex items-center gap-[18px]">
                             <div class="w-10 h-10 overflow-hidden rounded-full">
-                              <img src="src/images/user/user-03.jpg" alt="user" />
+                              <img src="{{ asset('src/images/user/user-03.jpg') }}" alt="user" />
                             </div>
                             <div>
                               <p class="text-gray-700 text-theme-sm dark:text-gray-400">
@@ -302,7 +302,7 @@
                         <td class="py-3">
                           <div class="flex items-center w-full gap-5">
                             <div class="w-full max-w-8">
-                              <img src="src/images/brand/brand-03.svg" alt="brand" />
+                              <img src="{{ asset('src/images/brand/brand-03.svg') }}" alt="brand" />
                             </div>
                             <div class="truncate">
                               <p class="text-theme-sm mb-0.5 truncate font-medium text-gray-700 dark:text-gray-400">
@@ -325,7 +325,7 @@
                         <td class="py-3" colspan="1">
                           <div class="flex items-center gap-[18px]">
                             <div class="w-10 h-10 overflow-hidden rounded-full">
-                              <img src="src/images/user/user-04.jpg" alt="user" />
+                              <img src="{{ asset('src/images/user/user-04.jpg') }}" alt="user" />
                             </div>
                             <div>
                               <p class="text-gray-700 text-theme-sm dark:text-gray-400">
@@ -337,7 +337,7 @@
                         <td class="py-3">
                           <div class="flex items-center w-full gap-5">
                             <div class="w-full max-w-8">
-                              <img src="src/images/brand/brand-04.svg" alt="brand" />
+                              <img src="{{ asset('src/images/brand/brand-04.svg') }}" alt="brand" />
                             </div>
                             <div class="truncate">
                               <p class="text-theme-sm mb-0.5 truncate font-medium text-gray-700 dark:text-gray-400">
@@ -360,7 +360,7 @@
                         <td class="py-3" colspan="1">
                           <div class="flex items-center gap-[18px]">
                             <div class="w-10 h-10 overflow-hidden rounded-full">
-                              <img src="src/images/user/user-05.jpg" alt="user" />
+                              <img src="{{ asset('src/images/user/user-05.jpg') }}" alt="user" />
                             </div>
                             <div>
                               <p class="text-gray-700 text-theme-sm dark:text-gray-400">
@@ -372,7 +372,7 @@
                         <td class="py-3">
                           <div class="flex items-center w-full gap-5">
                             <div class="w-full max-w-8">
-                              <img src="src/images/brand/brand-02.svg" alt="brand" />
+                              <img src="{{ asset('src/images/brand/brand-02.svg') }}" alt="brand" />
                             </div>
                             <div class="truncate">
                               <p class="text-theme-sm mb-0.5 truncate font-medium text-gray-700 dark:text-gray-400">
@@ -395,7 +395,7 @@
                         <td class="py-3" colspan="1">
                           <div class="flex items-center gap-[18px]">
                             <div class="w-10 h-10 overflow-hidden rounded-full">
-                              <img src="src/images/user/user-06.jpg" alt="user" />
+                              <img src="{{ asset('src/images/user/user-06.jpg') }}" alt="user" />
                             </div>
                             <div>
                               <p class="text-gray-700 text-theme-sm dark:text-gray-400">
@@ -407,7 +407,7 @@
                         <td class="py-3">
                           <div class="flex items-center w-full gap-5">
                             <div class="w-full max-w-8">
-                              <img src="src/images/brand/brand-03.svg" alt="brand" />
+                              <img src="{{ asset('src/images/brand/brand-03.svg') }}" alt="brand" />
                             </div>
                             <div class="truncate">
                               <p class="text-theme-sm mb-0.5 truncate font-medium text-gray-700 dark:text-gray-400">
@@ -598,7 +598,7 @@
                     class="flex items-center justify-between border-b border-gray-100 py-3 last:border-b-0 dark:border-gray-800">
                     <div class="flex items-center gap-4">
                       <div class="w-full max-w-8 items-center rounded-full">
-                        <img src="src/images/brand/brand-05.svg" alt="brand" />
+                        <img src="{{ asset('src/images/brand/brand-05.svg') }}" alt="brand" />
                       </div>
                       <div>
                         <p class="text-theme-sm font-medium text-gray-700 dark:text-gray-300">
@@ -623,7 +623,7 @@
                     class="flex items-center justify-between border-b border-gray-100 py-3 last:border-b-0 dark:border-gray-800">
                     <div class="flex items-center gap-4">
                       <div class="w-full max-w-8 items-center rounded-full">
-                        <img src="src/images/brand/brand-06.svg" alt="brand" />
+                        <img src="{{ asset('src/images/brand/brand-06.svg') }}" alt="brand" />
                       </div>
                       <div>
                         <p class="text-theme-sm font-medium text-gray-700 dark:text-gray-300">
@@ -648,7 +648,7 @@
                     class="flex items-center justify-between border-b border-gray-100 py-3 last:border-b-0 dark:border-gray-800">
                     <div class="flex items-center gap-4">
                       <div class="w-full max-w-8 items-center rounded-full">
-                        <img src="src/images/brand/brand-02.svg" alt="brand" />
+                        <img src="{{ asset('src/images/brand/brand-02.svg') }}" alt="brand" />
                       </div>
                       <div>
                         <p class="text-theme-sm font-medium text-gray-700 dark:text-gray-300">
@@ -673,7 +673,7 @@
                     class="flex items-center justify-between border-b border-gray-100 py-3 last:border-b-0 dark:border-gray-800">
                     <div class="flex items-center gap-4">
                       <div class="w-full max-w-8 items-center rounded-full">
-                        <img src="src/images/brand/brand-04.svg" alt="brand" />
+                        <img src="{{ asset('src/images/brand/brand-04.svg') }}" alt="brand" />
                       </div>
                       <div>
                         <p class="text-theme-sm font-medium text-gray-700 dark:text-gray-300">

@@ -402,7 +402,7 @@
                   <div class="flex justify-between rounded-xl bg-white p-2 dark:bg-gray-900">
                     <div class="flex items-center gap-3">
                       <div>
-                        <img src="src/images/logistics/avatar-1.png" class="h-12 w-12 rounded-full" alt="" />
+                        <img src="{{ asset('src/images/logistics/avatar-1.png') }}" class="h-12 w-12 rounded-full" alt="" />
                       </div>
                       <div>
                         <p class="text-xs text-gray-500 dark:text-gray-400">

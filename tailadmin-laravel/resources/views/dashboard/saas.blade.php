@@ -590,11 +590,11 @@
                           class="grid grid-cols-2 justify-between gap-4 rounded-xl border border-gray-100 py-4 dark:border-gray-800">
                           <div class="px-5">
                             <div class="flex -space-x-3">
-                              <img src="src/images/user/user-01.jpg"
+                              <img src="{{ asset('src/images/user/user-01.jpg') }}"
                                 class="size-12 rounded-full ring-2 ring-white dark:ring-gray-800/90" alt="" />
-                              <img src="src/images/user/user-02.jpg"
+                              <img src="{{ asset('src/images/user/user-02.jpg') }}"
                                 class="size-12 rounded-full ring-2 ring-white dark:ring-gray-800/90" alt="" />
-                              <img src="src/images/user/user-03.jpg"
+                              <img src="{{ asset('src/images/user/user-03.jpg') }}"
                                 class="size-12 rounded-full ring-2 ring-white dark:ring-gray-800/90" alt="" />
                               <div
                                 class="inline-flex size-12 shrink-0 items-center justify-center rounded-full bg-gray-200 text-sm font-medium text-gray-700 ring-2 ring-white dark:ring-gray-800/90">
@@ -681,7 +681,7 @@
                     <!-- Francisco Grbbs -->
                     <div class="relative mb-6 flex">
                       <div class="z-10 flex-shrink-0">
-                        <img src="src/images/user/user-01.jpg" alt="Francisco Grbbs"
+                        <img src="{{ asset('src/images/user/user-01.jpg') }}" alt="Francisco Grbbs"
                           class="size-10 rounded-full object-cover ring-4 ring-white dark:ring-gray-800" />
                       </div>
                       <div class="ml-4">
@@ -711,7 +711,7 @@
                     <!-- Courtney Henry -->
                     <div class="relative mb-6 flex">
                       <div class="z-10 flex-shrink-0">
-                        <img src="src/images/user/user-03.jpg" alt="Courtney Henry"
+                        <img src="{{ asset('src/images/user/user-03.jpg') }}" alt="Courtney Henry"
                           class="size-10 rounded-full object-cover ring-4 ring-white dark:ring-gray-800" />
                       </div>
                       <div class="ml-4">
@@ -731,7 +731,7 @@
                     <!-- Bessie Cooper -->
                     <div class="relative mb-6 flex">
                       <div class="z-10 flex-shrink-0">
-                        <img src="src/images/user/user-04.jpg" alt="Bessie Cooper"
+                        <img src="{{ asset('src/images/user/user-04.jpg') }}" alt="Bessie Cooper"
                           class="size-10 rounded-full object-cover ring-4 ring-white dark:ring-gray-800" />
                       </div>
                       <div class="ml-4">
@@ -751,7 +751,7 @@
                     <!-- Theresa Web -->
                     <div class="relative flex">
                       <div class="z-10 flex-shrink-0">
-                        <img src="src/images/user/user-05.jpg" alt="Theresa Web"
+                        <img src="{{ asset('src/images/user/user-05.jpg') }}" alt="Theresa Web"
                           class="size-10 rounded-full object-cover ring-4 ring-white dark:ring-gray-800" />
                       </div>
                       <div class="ml-4">

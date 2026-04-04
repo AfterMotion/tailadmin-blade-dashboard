@@ -78,7 +78,7 @@
                                 <article>
                                     <div class="mb-6 flex items-center justify-between">
                                         <div class="flex items-center gap-3">
-                                            <img src="src/images/support/user-1.jpg" class="h-10 w-10 shrink-0 rounded-full"
+                                            <img src="{{ asset('src/images/support/user-1.jpg') }}" class="h-10 w-10 shrink-0 rounded-full"
                                                 alt="" />
                                             <div>
                                                 <p class="text-sm font-medium text-gray-800 dark:text-white/90">
@@ -116,7 +116,7 @@
                                 <article>
                                     <div class="mb-6 flex items-center justify-between">
                                         <div class="flex items-center gap-3">
-                                            <img src="src/images/support/user-2.jpg" class="h-10 w-10 shrink-0 rounded-full"
+                                            <img src="{{ asset('src/images/support/user-2.jpg') }}" class="h-10 w-10 shrink-0 rounded-full"
                                                 alt="" />
                                             <div>
                                                 <p class="text-sm font-medium text-gray-800 dark:text-white/90">
@@ -163,7 +163,7 @@
                                 <article>
                                     <div class="mb-6 flex items-center justify-between">
                                         <div class="flex items-center gap-3">
-                                            <img src="src/images/support/user-1.jpg" class="h-10 w-10 shrink-0 rounded-full"
+                                            <img src="{{ asset('src/images/support/user-1.jpg') }}" class="h-10 w-10 shrink-0 rounded-full"
                                                 alt="" />
                                             <div>
                                                 <p class="text-sm font-medium text-gray-800 dark:text-white/90">

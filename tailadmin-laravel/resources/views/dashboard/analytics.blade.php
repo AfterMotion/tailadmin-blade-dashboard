@@ -557,7 +557,7 @@
                   <div class="flex items-center justify-between">
                     <div class="flex items-center gap-3">
                       <div class="w-full max-w-8 items-center rounded-full">
-                        <img src="src/images/country/country-01.svg" alt="usa" />
+                        <img src="{{ asset('src/images/country/country-01.svg') }}" alt="usa" />
                       </div>
                       <div>
                         <p class="text-theme-sm font-semibold text-gray-800 dark:text-white/90">
@@ -584,7 +584,7 @@
                   <div class="flex items-center justify-between">
                     <div class="flex items-center gap-3">
                       <div class="w-full max-w-8 items-center rounded-full">
-                        <img src="src/images/country/country-02.svg" alt="france" />
+                        <img src="{{ asset('src/images/country/country-02.svg') }}" alt="france" />
                       </div>
                       <div>
                         <p class="text-theme-sm font-semibold text-gray-800 dark:text-white/90">
@@ -693,7 +693,7 @@
                         </td>
                         <td class="px-6 py-3.5">
                           <div class="w-5 h-5 overflow-hidden rounded-full">
-                            <img src="src/images/country/country-01.svg" alt="country" />
+                            <img src="{{ asset('src/images/country/country-01.svg') }}" alt="country" />
                           </div>
                         </td>
                         <td class="px-6 py-3.5">
@@ -718,7 +718,7 @@
                         </td>
                         <td class="px-6 py-3.5">
                           <div class="w-5 h-5 overflow-hidden rounded-full">
-                            <img src="src/images/country/country-03.svg" alt="country" />
+                            <img src="{{ asset('src/images/country/country-03.svg') }}" alt="country" />
                           </div>
                         </td>
                         <td class="px-6 py-3.5">
@@ -743,7 +743,7 @@
                         </td>
                         <td class="px-6 py-3.5">
                           <div class="w-5 h-5 overflow-hidden rounded-full">
-                            <img src="src/images/country/country-04.svg" alt="country" />
+                            <img src="{{ asset('src/images/country/country-04.svg') }}" alt="country" />
                           </div>
                         </td>
                         <td class="px-6 py-3.5">
@@ -766,7 +766,7 @@
                         </td>
                         <td class="px-6 py-3.5">
                           <div class="w-5 h-5 overflow-hidden rounded-full">
-                            <img src="src/images/country/country-05.svg" alt="country" />
+                            <img src="{{ asset('src/images/country/country-05.svg') }}" alt="country" />
                           </div>
                         </td>
                         <td class="px-6 py-3.5">
@@ -791,7 +791,7 @@
                         </td>
                         <td class="px-6 py-3.5">
                           <div class="w-5 h-5 overflow-hidden rounded-full">
-                            <img src="src/images/country/country-06.svg" alt="country" />
+                            <img src="{{ asset('src/images/country/country-06.svg') }}" alt="country" />
                           </div>
                         </td>
                         <td class="px-6 py-3.5">
@@ -814,7 +814,7 @@
                         </td>
                         <td class="px-6 py-3.5">
                           <div class="w-5 h-5 overflow-hidden rounded-full">
-                            <img src="src/images/country/country-07.svg" alt="country" />
+                            <img src="{{ asset('src/images/country/country-07.svg') }}" alt="country" />
                           </div>
                         </td>
                         <td class="px-6 py-3.5">
@@ -837,7 +837,7 @@
                         </td>
                         <td class="px-6 py-3.5">
                           <div class="w-5 h-5 overflow-hidden rounded-full">
-                            <img src="src/images/country/country-08.svg" alt="country" />
+                            <img src="{{ asset('src/images/country/country-08.svg') }}" alt="country" />
                           </div>
                         </td>
                         <td class="px-6 py-3.5">

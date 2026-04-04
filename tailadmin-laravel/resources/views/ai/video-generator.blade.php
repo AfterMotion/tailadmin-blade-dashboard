@@ -38,7 +38,7 @@
                 <div class="mb-6 flex justify-start">
                   <div class="max-w-[720px]">
                     <div class="relative rounded-xl">
-                      <img src="src/images/ai/video-thumb.png" class="w-full rounded-xl" alt="" />
+                      <img src="{{ asset('src/images/ai/video-thumb.png') }}" class="w-full rounded-xl" alt="" />
                       <a href="https://www.youtube.com/watch?v=_iHmNaQBtKk"
                         class="video-popup absolute top-1/2 left-1/2 flex h-20 w-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white/40 backdrop-blur-[10px]">
                         <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">

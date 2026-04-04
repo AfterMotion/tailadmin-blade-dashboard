@@ -221,7 +221,7 @@
 
                         <div
                           class="h-6 w-full max-w-6 overflow-hidden rounded-full border-[0.5px] border-gray-200 dark:border-gray-800">
-                          <img src="src/images/user/user-01.jpg" alt="user" />
+                          <img src="{{ asset('src/images/user/user-01.jpg') }}" alt="user" />
                         </div>
                       </div>
                     </div>
@@ -302,7 +302,7 @@
 
                         <div
                           class="h-6 w-full max-w-6 overflow-hidden rounded-full border-[0.5px] border-gray-200 dark:border-gray-800">
-                          <img src="src/images/user/user-13.jpg" alt="user" />
+                          <img src="{{ asset('src/images/user/user-13.jpg') }}" alt="user" />
                         </div>
                       </div>
                     </div>
@@ -376,7 +376,7 @@
 
                         <div
                           class="h-6 w-full max-w-6 overflow-hidden rounded-full border-[0.5px] border-gray-200 dark:border-gray-800">
-                          <img src="src/images/user/user-15.jpg" alt="user" />
+                          <img src="{{ asset('src/images/user/user-15.jpg') }}" alt="user" />
                         </div>
                       </div>
                     </div>
@@ -484,7 +484,7 @@
 
                         <div
                           class="h-6 w-full max-w-6 overflow-hidden rounded-full border-[0.5px] border-gray-200 dark:border-gray-800">
-                          <img src="src/images/user/user-09.jpg" alt="user" />
+                          <img src="{{ asset('src/images/user/user-09.jpg') }}" alt="user" />
                         </div>
                       </div>
                     </div>
@@ -569,7 +569,7 @@
 
                         <div
                           class="h-6 w-full max-w-6 overflow-hidden rounded-full border-[0.5px] border-gray-200 dark:border-gray-800">
-                          <img src="src/images/user/user-10.jpg" alt="user" />
+                          <img src="{{ asset('src/images/user/user-10.jpg') }}" alt="user" />
                         </div>
                       </div>
                     </div>
@@ -638,7 +638,7 @@
 
                         <div
                           class="h-6 w-full max-w-6 overflow-hidden rounded-full border-[0.5px] border-gray-200 dark:border-gray-800">
-                          <img src="src/images/user/user-11.jpg" alt="user" />
+                          <img src="{{ asset('src/images/user/user-11.jpg') }}" alt="user" />
                         </div>
                       </div>
                     </div>
@@ -708,7 +708,7 @@
 
                         <div
                           class="h-6 w-full max-w-6 overflow-hidden rounded-full border-[0.5px] border-gray-200 dark:border-gray-800">
-                          <img src="src/images/user/user-12.jpg" alt="user" />
+                          <img src="{{ asset('src/images/user/user-12.jpg') }}" alt="user" />
                         </div>
                       </div>
                     </div>
@@ -816,7 +816,7 @@
 
                         <div
                           class="h-6 w-full max-w-6 overflow-hidden rounded-full border-[0.5px] border-gray-200 dark:border-gray-800">
-                          <img src="src/images/user/user-09.jpg" alt="user" />
+                          <img src="{{ asset('src/images/user/user-09.jpg') }}" alt="user" />
                         </div>
                       </div>
                     </div>
@@ -879,7 +879,7 @@
 
                         <div
                           class="h-6 w-full max-w-6 overflow-hidden rounded-full border-[0.5px] border-gray-200 dark:border-gray-800">
-                          <img src="src/images/user/user-10.jpg" alt="user" />
+                          <img src="{{ asset('src/images/user/user-10.jpg') }}" alt="user" />
                         </div>
                       </div>
                     </div>
@@ -964,7 +964,7 @@
 
                         <div
                           class="h-6 w-full max-w-6 overflow-hidden rounded-full border-[0.5px] border-gray-200 dark:border-gray-800">
-                          <img src="src/images/user/user-11.jpg" alt="user" />
+                          <img src="{{ asset('src/images/user/user-11.jpg') }}" alt="user" />
                         </div>
                       </div>
                     </div>
@@ -1038,7 +1038,7 @@
 
                         <div
                           class="h-6 w-full max-w-6 overflow-hidden rounded-full border-[0.5px] border-gray-200 dark:border-gray-800">
-                          <img src="src/images/user/user-12.jpg" alt="user" />
+                          <img src="{{ asset('src/images/user/user-12.jpg') }}" alt="user" />
                         </div>
                       </div>
                     </div>

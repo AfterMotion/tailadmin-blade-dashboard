@@ -44,7 +44,7 @@
                             <div
                                 class="rounded-xl border border-gray-200 bg-white p-4 dark:border-gray-800 dark:bg-white/[0.03]">
                                 <div class="mb-5 overflow-hidden rounded-lg">
-                                    <img src="src/images/cards/card-01.png" alt="card"
+                                    <img src="{{ asset('src/images/cards/card-01.png') }}" alt="card"
                                         class="overflow-hidden rounded-lg" />
                                 </div>
 
@@ -71,7 +71,7 @@
                             <div
                                 class="rounded-xl border border-gray-200 bg-white p-4 dark:border-gray-800 dark:bg-white/[0.03]">
                                 <div class="mb-5 overflow-hidden rounded-lg">
-                                    <img src="src/images/cards/card-02.png" alt="card"
+                                    <img src="{{ asset('src/images/cards/card-02.png') }}" alt="card"
                                         class="overflow-hidden rounded-lg" />
                                 </div>
 
@@ -94,7 +94,7 @@
                             <div
                                 class="rounded-xl border border-gray-200 bg-white p-4 dark:border-gray-800 dark:bg-white/[0.03]">
                                 <div class="mb-5 overflow-hidden rounded-lg">
-                                    <img src="src/images/cards/card-03.png" alt="card"
+                                    <img src="{{ asset('src/images/cards/card-03.png') }}" alt="card"
                                         class="overflow-hidden rounded-lg" />
                                 </div>
 
@@ -139,7 +139,7 @@
                             <div
                                 class="flex flex-col gap-5 rounded-xl border border-gray-200 bg-white p-4 dark:border-gray-800 dark:bg-white/[0.03] sm:flex-row sm:items-center sm:gap-6">
                                 <div class="overflow-hidden rounded-lg">
-                                    <img src="src/images/cards/card-01.png" alt="card"
+                                    <img src="{{ asset('src/images/cards/card-01.png') }}" alt="card"
                                         class="overflow-hidden rounded-lg" />
                                 </div>
 
@@ -166,7 +166,7 @@
                             <div
                                 class="flex flex-col gap-5 rounded-xl border border-gray-200 bg-white p-4 dark:border-gray-800 dark:bg-white/[0.03] sm:flex-row sm:items-center sm:gap-6">
                                 <div class="overflow-hidden rounded-lg">
-                                    <img src="src/images/cards/card-03.png" alt="card"
+                                    <img src="{{ asset('src/images/cards/card-03.png') }}" alt="card"
                                         class="overflow-hidden rounded-lg" />
                                 </div>
 

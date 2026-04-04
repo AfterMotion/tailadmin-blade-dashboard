@@ -439,7 +439,7 @@
                         <div class="custom-scrollbar block h-full max-h-full overflow-auto p-5 xl:p-6">
                             <div class="mb-9 flex items-center gap-3">
                                 <div class="h-12 w-12 overflow-hidden rounded-full">
-                                    <img src="src/images/user/user-18.jpg" alt="user" />
+                                    <img src="{{ asset('src/images/user/user-18.jpg') }}" alt="user" />
                                 </div>
 
                                 <div>
@@ -513,7 +513,7 @@
                                     <div
                                         class="relative flex w-full cursor-pointer items-center gap-3 rounded-xl border border-gray-200 bg-white py-2.5 pl-3 pr-5 dark:border-gray-800 dark:bg-white/5 sm:w-auto">
                                         <div class="h-10 w-full max-w-10">
-                                            <img src="src/images/task/pdf.svg" alt="icon" />
+                                            <img src="{{ asset('src/images/task/pdf.svg') }}" alt="icon" />
                                         </div>
                                         <div>
                                             <p class="text-sm font-medium text-gray-800 dark:text-white/90">
@@ -534,7 +534,7 @@
                                     <div
                                         class="relative flex w-full cursor-pointer items-center gap-3 rounded-xl border border-gray-200 bg-white py-2.5 pl-3 pr-5 dark:border-gray-800 dark:bg-white/5 sm:w-auto">
                                         <div class="h-10 w-full max-w-10">
-                                            <img src="src/images/task/google-drive.svg" alt="icon" />
+                                            <img src="{{ asset('src/images/task/google-drive.svg') }}" alt="icon" />
                                         </div>
                                         <div>
                                             <p class="text-sm font-medium text-gray-800 dark:text-white/90">

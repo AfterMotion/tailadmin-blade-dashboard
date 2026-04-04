@@ -15,7 +15,7 @@
                   class="rounded-2xl border border-gray-200 bg-white px-6 pb-5 pt-6 dark:border-gray-800 dark:bg-white/[0.03]">
                   <div class="mb-6 flex items-center gap-3">
                     <div class="h-10 w-10">
-                      <img src="src/images/brand/brand-07.svg" alt="brand" />
+                      <img src="{{ asset('src/images/brand/brand-07.svg') }}" alt="brand" />
                     </div>
 
                     <div>
@@ -55,7 +55,7 @@
                   class="rounded-2xl border border-gray-200 bg-white px-6 pb-5 pt-6 dark:border-gray-800 dark:bg-white/[0.03]">
                   <div class="mb-6 flex items-center gap-3">
                     <div class="h-10 w-10">
-                      <img src="src/images/brand/brand-08.svg" alt="brand" />
+                      <img src="{{ asset('src/images/brand/brand-08.svg') }}" alt="brand" />
                     </div>
 
                     <div>
@@ -95,7 +95,7 @@
                   class="rounded-2xl border border-gray-200 bg-white px-6 pb-5 pt-6 dark:border-gray-800 dark:bg-white/[0.03]">
                   <div class="mb-6 flex items-center gap-3">
                     <div class="h-10 w-10">
-                      <img src="src/images/brand/brand-09.svg" alt="brand" />
+                      <img src="{{ asset('src/images/brand/brand-09.svg') }}" alt="brand" />
                     </div>
 
                     <div>
@@ -135,7 +135,7 @@
                   class="rounded-2xl border border-gray-200 bg-white px-6 pb-5 pt-6 dark:border-gray-800 dark:bg-white/[0.03]">
                   <div class="mb-6 flex items-center gap-3">
                     <div class="h-10 w-10">
-                      <img src="src/images/brand/brand-10.svg" alt="brand" />
+                      <img src="{{ asset('src/images/brand/brand-10.svg') }}" alt="brand" />
                     </div>
 
                     <div>
@@ -250,7 +250,7 @@
                           class="flex items-center justify-between pb-5 mb-5 border-b border-gray-200 dark:border-gray-800">
                           <div class="flex items-center gap-3">
                             <div class="w-10 h-10">
-                              <img src="src/images/brand/brand-09.svg" alt="brand" />
+                              <img src="{{ asset('src/images/brand/brand-09.svg') }}" alt="brand" />
                             </div>
 
                             <div>
@@ -305,7 +305,7 @@
                           class="flex items-center justify-between pb-5 mb-5 border-b border-gray-200 dark:border-gray-800">
                           <div class="flex items-center gap-3">
                             <div class="w-10 h-10">
-                              <img src="src/images/brand/brand-07.svg" alt="brand" />
+                              <img src="{{ asset('src/images/brand/brand-07.svg') }}" alt="brand" />
                             </div>
 
                             <div>
@@ -360,7 +360,7 @@
                           class="flex items-center justify-between pb-5 mb-5 border-b border-gray-200 dark:border-gray-800">
                           <div class="flex items-center gap-3">
                             <div class="w-10 h-10">
-                              <img src="src/images/brand/brand-11.svg" alt="brand" />
+                              <img src="{{ asset('src/images/brand/brand-11.svg') }}" alt="brand" />
                             </div>
 
                             <div>
@@ -415,7 +415,7 @@
                           class="flex items-center justify-between pb-5 mb-5 border-b border-gray-200 dark:border-gray-800">
                           <div class="flex items-center gap-3">
                             <div class="w-10 h-10">
-                              <img src="src/images/brand/brand-08.svg" alt="brand" />
+                              <img src="{{ asset('src/images/brand/brand-08.svg') }}" alt="brand" />
                             </div>
 
                             <div>
@@ -470,7 +470,7 @@
                           class="flex items-center justify-between pb-5 mb-5 border-b border-gray-200 dark:border-gray-800">
                           <div class="flex items-center gap-3">
                             <div class="w-10 h-10">
-                              <img src="src/images/brand/brand-10.svg" alt="brand" />
+                              <img src="{{ asset('src/images/brand/brand-10.svg') }}" alt="brand" />
                             </div>
 
                             <div>
@@ -599,7 +599,7 @@
                       class="flex items-center justify-between border-b border-gray-200 pb-4 pt-4 first:pt-0 last:border-b-0 last:pb-0 dark:border-gray-800">
                       <div class="flex items-center gap-3">
                         <div class="h-10 w-10">
-                          <img src="src/images/brand/brand-07.svg" alt="brand" />
+                          <img src="{{ asset('src/images/brand/brand-07.svg') }}" alt="brand" />
                         </div>
 
                         <div>
@@ -638,7 +638,7 @@
                       class="flex items-center justify-between border-b border-gray-200 pb-4 pt-4 first:pt-0 last:border-b-0 last:pb-0 dark:border-gray-800">
                       <div class="flex items-center gap-3">
                         <div class="h-10 w-10">
-                          <img src="src/images/brand/brand-11.svg" alt="brand" />
+                          <img src="{{ asset('src/images/brand/brand-11.svg') }}" alt="brand" />
                         </div>
 
                         <div>
@@ -677,7 +677,7 @@
                       class="flex items-center justify-between border-b border-gray-200 pb-4 pt-4 first:pt-0 last:border-b-0 last:pb-0 dark:border-gray-800">
                       <div class="flex items-center gap-3">
                         <div class="h-10 w-10">
-                          <img src="src/images/brand/brand-12.svg" alt="brand" />
+                          <img src="{{ asset('src/images/brand/brand-12.svg') }}" alt="brand" />
                         </div>
 
                         <div>
@@ -716,7 +716,7 @@
                       class="flex items-center justify-between border-b border-gray-200 pb-4 pt-4 first:pt-0 last:border-b-0 last:pb-0 dark:border-gray-800">
                       <div class="flex items-center gap-3">
                         <div class="h-10 w-10">
-                          <img src="src/images/brand/brand-13.svg" alt="brand" />
+                          <img src="{{ asset('src/images/brand/brand-13.svg') }}" alt="brand" />
                         </div>
 
                         <div>
@@ -755,7 +755,7 @@
                       class="flex items-center justify-between border-b border-gray-200 pb-4 pt-4 first:pt-0 last:border-b-0 last:pb-0 dark:border-gray-800">
                       <div class="flex items-center gap-3">
                         <div class="h-10 w-10">
-                          <img src="src/images/brand/brand-14.svg" alt="brand" />
+                          <img src="{{ asset('src/images/brand/brand-14.svg') }}" alt="brand" />
                         </div>
 
                         <div>
@@ -794,7 +794,7 @@
                       class="flex items-center justify-between border-b border-gray-200 pb-4 pt-4 first:pt-0 last:border-b-0 last:pb-0 dark:border-gray-800">
                       <div class="flex items-center gap-3">
                         <div class="h-10 w-10">
-                          <img src="src/images/brand/brand-07.svg" alt="brand" />
+                          <img src="{{ asset('src/images/brand/brand-07.svg') }}" alt="brand" />
                         </div>
 
                         <div>
@@ -833,7 +833,7 @@
                       class="flex items-center justify-between border-b border-gray-200 pb-4 pt-4 first:pt-0 last:border-b-0 last:pb-0 dark:border-gray-800">
                       <div class="flex items-center gap-3">
                         <div class="h-10 w-10">
-                          <img src="src/images/brand/brand-11.svg" alt="brand" />
+                          <img src="{{ asset('src/images/brand/brand-11.svg') }}" alt="brand" />
                         </div>
 
                         <div>
@@ -872,7 +872,7 @@
                       class="flex items-center justify-between border-b border-gray-200 pb-4 pt-4 first:pt-0 last:border-b-0 last:pb-0 dark:border-gray-800">
                       <div class="flex items-center gap-3">
                         <div class="h-10 w-10">
-                          <img src="src/images/brand/brand-12.svg" alt="brand" />
+                          <img src="{{ asset('src/images/brand/brand-12.svg') }}" alt="brand" />
                         </div>
 
                         <div>
@@ -911,7 +911,7 @@
                       class="flex items-center justify-between border-b border-gray-200 pb-4 pt-4 first:pt-0 last:border-b-0 last:pb-0 dark:border-gray-800">
                       <div class="flex items-center gap-3">
                         <div class="h-10 w-10">
-                          <img src="src/images/brand/brand-13.svg" alt="brand" />
+                          <img src="{{ asset('src/images/brand/brand-13.svg') }}" alt="brand" />
                         </div>
 
                         <div>
@@ -950,7 +950,7 @@
                       class="flex items-center justify-between border-b border-gray-200 pb-4 pt-4 first:pt-0 last:border-b-0 last:pb-0 dark:border-gray-800">
                       <div class="flex items-center gap-3">
                         <div class="h-10 w-10">
-                          <img src="src/images/brand/brand-14.svg" alt="brand" />
+                          <img src="{{ asset('src/images/brand/brand-14.svg') }}" alt="brand" />
                         </div>
 
                         <div>
@@ -1054,7 +1054,7 @@
                           <div class="col-span-3 flex items-center">
                             <div class="flex items-center gap-3">
                               <div class="h-8 w-8">
-                                <img src="src/images/brand/brand-08.svg" alt="brand" />
+                                <img src="{{ asset('src/images/brand/brand-08.svg') }}" alt="brand" />
                               </div>
 
                               <div>
@@ -1126,7 +1126,7 @@
                           <div class="flex items-center">
                             <div class="flex items-center gap-3">
                               <div class="h-8 w-8">
-                                <img src="src/images/brand/brand-07.svg" alt="brand" />
+                                <img src="{{ asset('src/images/brand/brand-07.svg') }}" alt="brand" />
                               </div>
 
                               <div>
@@ -1198,7 +1198,7 @@
                           <div class="flex items-center">
                             <div class="flex items-center gap-3">
                               <div class="h-8 w-8">
-                                <img src="src/images/brand/brand-15.svg" alt="brand" />
+                                <img src="{{ asset('src/images/brand/brand-15.svg') }}" alt="brand" />
                               </div>
 
                               <div>
@@ -1270,7 +1270,7 @@
                           <div class="flex items-center">
                             <div class="flex items-center gap-3">
                               <div class="h-8 w-8">
-                                <img src="src/images/brand/brand-02.svg" alt="brand" />
+                                <img src="{{ asset('src/images/brand/brand-02.svg') }}" alt="brand" />
                               </div>
 
                               <div>
@@ -1342,7 +1342,7 @@
                           <div class="flex items-center">
                             <div class="flex items-center gap-3">
                               <div class="h-8 w-8">
-                                <img src="src/images/brand/brand-10.svg" alt="brand" />
+                                <img src="{{ asset('src/images/brand/brand-10.svg') }}" alt="brand" />
                               </div>
 
                               <div>

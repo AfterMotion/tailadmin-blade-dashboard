@@ -43,28 +43,28 @@
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-01.png" alt="carousel" />
+                        <img src="{{ asset('src/images/carousel/carousel-01.png') }}" alt="carousel" />
                       </div>
                     </div>
 
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-02.png" alt="carousel" />
+                        <img src="{{ asset('src/images/carousel/carousel-02.png') }}" alt="carousel" />
                       </div>
                     </div>
 
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-03.png" alt="carousel" />
+                        <img src="{{ asset('src/images/carousel/carousel-03.png') }}" alt="carousel" />
                       </div>
                     </div>
 
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-04.png" alt="carousel" />
+                        <img src="{{ asset('src/images/carousel/carousel-04.png') }}" alt="carousel" />
                       </div>
                     </div>
                   </div>
@@ -84,28 +84,28 @@
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-02.png" alt="carousel" />
+                        <img src="{{ asset('src/images/carousel/carousel-02.png') }}" alt="carousel" />
                       </div>
                     </div>
 
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-03.png" alt="carousel" />
+                        <img src="{{ asset('src/images/carousel/carousel-03.png') }}" alt="carousel" />
                       </div>
                     </div>
 
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-04.png" alt="carousel" />
+                        <img src="{{ asset('src/images/carousel/carousel-04.png') }}" alt="carousel" />
                       </div>
                     </div>
 
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-01.png" alt="carousel" />
+                        <img src="{{ asset('src/images/carousel/carousel-01.png') }}" alt="carousel" />
                       </div>
                     </div>
                   </div>
@@ -141,28 +141,28 @@
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-03.png" alt="carousel" />
+                        <img src="{{ asset('src/images/carousel/carousel-03.png') }}" alt="carousel" />
                       </div>
                     </div>
 
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-04.png" alt="carousel" />
+                        <img src="{{ asset('src/images/carousel/carousel-04.png') }}" alt="carousel" />
                       </div>
                     </div>
 
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-01.png" alt="carousel" />
+                        <img src="{{ asset('src/images/carousel/carousel-01.png') }}" alt="carousel" />
                       </div>
                     </div>
 
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-02.png" alt="carousel" />
+                        <img src="{{ asset('src/images/carousel/carousel-02.png') }}" alt="carousel" />
                       </div>
                     </div>
                   </div>
@@ -185,28 +185,28 @@
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-04.png" alt="carousel" />
+                        <img src="{{ asset('src/images/carousel/carousel-04.png') }}" alt="carousel" />
                       </div>
                     </div>
 
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-01.png" alt="carousel" />
+                        <img src= src/images/carousel/carousel-01.png" alt="carousel" />
                       </div>
                     </div>
 
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-02.png" alt="carousel" />
+                        <img src="{{ asset('src/images/carousel/carousel-02.png') }}" alt="carousel" />
                       </div>
                     </div>
 
                     <!-- slider item -->
                     <div class="swiper-slide">
                       <div class="overflow-hidden">
-                        <img src="src/images/carousel/carousel-03.png" alt="carousel" />
+                        <img src="{{ asset('src/images/carousel/carousel-03.png') }}" alt="carousel" />
                       </div>
                     </div>
                   </div>

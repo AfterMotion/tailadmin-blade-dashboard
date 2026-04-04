@@ -152,7 +152,7 @@
                                 <div
                                     class="flex cursor-pointer items-center gap-3 rounded-lg p-3 hover:bg-gray-100 dark:hover:bg-white/[0.03]">
                                     <div class="relative h-12 w-full max-w-[48px] rounded-full">
-                                        <img src="src/images/user/user-18.jpg" alt="profile"
+                                        <img src="{{ asset('src/images/user/user-18.jpg') }}" alt="profile"
                                             class="h-full w-full overflow-hidden rounded-full object-cover object-center" />
                                         <span
                                             class="bg-success-500 absolute right-0 bottom-0 block h-3 w-3 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
@@ -176,7 +176,7 @@
                                 <div
                                     class="flex cursor-pointer items-center gap-3 rounded-lg p-3 hover:bg-gray-100 dark:hover:bg-white/[0.03]">
                                     <div class="relative h-12 w-full max-w-[48px] rounded-full">
-                                        <img src="src/images/user/user-17.jpg" alt="profile"
+                                        <img src="{{ asset('src/images/user/user-17.jpg') }}" alt="profile"
                                             class="h-full w-full overflow-hidden rounded-full object-cover object-center" />
                                         <span
                                             class="bg-success-500 absolute right-0 bottom-0 block h-3 w-3 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
@@ -200,7 +200,7 @@
                                 <div
                                     class="flex cursor-pointer items-center gap-3 rounded-lg p-3 hover:bg-gray-100 dark:hover:bg-white/[0.03]">
                                     <div class="relative h-12 w-full max-w-[48px] rounded-full">
-                                        <img src="src/images/user/user-19.jpg" alt="profile"
+                                        <img src="{{ asset('src/images/user/user-19.jpg') }}" alt="profile"
                                             class="h-full w-full overflow-hidden rounded-full object-cover object-center" />
                                         <span
                                             class="bg-success-500 absolute right-0 bottom-0 block h-3 w-3 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
@@ -224,7 +224,7 @@
                                 <div
                                     class="flex cursor-pointer items-center gap-3 rounded-lg p-3 hover:bg-gray-100 dark:hover:bg-white/[0.03]">
                                     <div class="relative h-12 w-full max-w-[48px] rounded-full">
-                                        <img src="src/images/user/user-05.jpg" alt="profile"
+                                        <img src="{{ asset('src/images/user/user-05.jpg') }}" alt="profile"
                                             class="h-full w-full overflow-hidden rounded-full object-cover object-center" />
                                         <span
                                             class="bg-warning-500 absolute right-0 bottom-0 block h-3 w-3 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
@@ -248,7 +248,7 @@
                                 <div
                                     class="flex cursor-pointer items-center gap-3 rounded-lg p-3 hover:bg-gray-100 dark:hover:bg-white/[0.03]">
                                     <div class="relative h-12 w-full max-w-[48px] rounded-full">
-                                        <img src="src/images/user/user-20.jpg" alt="profile"
+                                        <img src="{{ asset('src/images/user/user-20.jpg') }}" alt="profile"
                                             class="h-full w-full overflow-hidden rounded-full object-cover object-center" />
                                         <span
                                             class="bg-success-500 absolute right-0 bottom-0 block h-3 w-3 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
@@ -272,7 +272,7 @@
                                 <div
                                     class="flex cursor-pointer items-center gap-3 rounded-lg p-3 hover:bg-gray-100 dark:hover:bg-white/[0.03]">
                                     <div class="relative h-12 w-full max-w-[48px] rounded-full">
-                                        <img src="src/images/user/user-34.jpg" alt="profile"
+                                        <img src="{{ asset('src/images/user/user-34.jpg') }}" alt="profile"
                                             class="h-full w-full overflow-hidden rounded-full object-cover object-center" />
                                         <span
                                             class="bg-success-500 absolute right-0 bottom-0 block h-3 w-3 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
@@ -296,7 +296,7 @@
                                 <div
                                     class="flex cursor-pointer items-center gap-3 rounded-lg p-3 hover:bg-gray-100 dark:hover:bg-white/[0.03]">
                                     <div class="relative h-12 w-full max-w-[48px] rounded-full">
-                                        <img src="src/images/user/user-35.jpg" alt="profile"
+                                        <img src="{{ asset('src/images/user/user-35.jpg') }}" alt="profile"
                                             class="h-full w-full overflow-hidden rounded-full object-cover object-center" />
                                         <span
                                             class="bg-success-500 absolute right-0 bottom-0 block h-3 w-3 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
@@ -320,7 +320,7 @@
                                 <div
                                     class="flex cursor-pointer items-center gap-3 rounded-lg p-3 hover:bg-gray-100 dark:hover:bg-white/[0.03]">
                                     <div class="relative h-12 w-full max-w-[48px] rounded-full">
-                                        <img src="src/images/user/user-36.jpg" alt="profile"
+                                        <img src="{{ asset('src/images/user/user-36.jpg') }}" alt="profile"
                                             class="h-full w-full overflow-hidden rounded-full object-cover object-center" />
                                         <span
                                             class="bg-error-500 absolute right-0 bottom-0 block h-3 w-3 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
@@ -344,7 +344,7 @@
                                 <div
                                     class="flex cursor-pointer items-center gap-3 rounded-lg p-3 hover:bg-gray-100 dark:hover:bg-white/[0.03]">
                                     <div class="relative h-12 w-full max-w-[48px] rounded-full">
-                                        <img src="src/images/user/user-37.jpg" alt="profile"
+                                        <img src="{{ asset('src/images/user/user-37.jpg') }}" alt="profile"
                                             class="h-full w-full overflow-hidden rounded-full object-cover object-center" />
                                         <span
                                             class="bg-success-500 absolute right-0 bottom-0 block h-3 w-3 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
@@ -379,7 +379,7 @@
                         class="sticky flex items-center justify-between border-b border-gray-200 px-5 py-4 dark:border-gray-800 xl:px-6">
                         <div class="flex items-center gap-3">
                             <div class="relative h-12 w-full max-w-[48px] rounded-full">
-                                <img src="src/images/user/user-17.jpg" alt="profile"
+                                <img src="{{ asset('src/images/user/user-17.jpg') }}" alt="profile"
                                     class="h-full w-full overflow-hidden rounded-full object-cover object-center" />
                                 <span
                                     class="absolute bottom-0 right-0 block h-3 w-3 rounded-full border-[1.5px] border-white bg-success-500 dark:border-gray-900"></span>
@@ -439,7 +439,7 @@
                         <div class="max-w-[350px]">
                             <div class="flex items-start gap-4">
                                 <div class="h-10 w-full max-w-10 rounded-full">
-                                    <img src="src/images/user/user-17.jpg" alt="profile"
+                                    <img src="{{ asset('src/images/user/user-17.jpg') }}" alt="profile"
                                         class="h-full w-full overflow-hidden rounded-full object-cover object-center" />
                                 </div>
 
@@ -471,7 +471,7 @@
                         <div class="max-w-[350px]">
                             <div class="flex items-start gap-4">
                                 <div class="h-10 w-full max-w-10 rounded-full">
-                                    <img src="src/images/user/user-17.jpg" alt="profile"
+                                    <img src="{{ asset('src/images/user/user-17.jpg') }}" alt="profile"
                                         class="h-full w-full overflow-hidden rounded-full object-cover object-center" />
                                 </div>
 
@@ -512,13 +512,13 @@
                         <div class="max-w-[350px]">
                             <div class="flex items-start gap-4">
                                 <div class="h-10 w-full max-w-10 rounded-full">
-                                    <img src="src/images/user/user-17.jpg" alt="profile"
+                                    <img src="{{ asset('src/images/user/user-17.jpg') }}" alt="profile"
                                         class="h-full w-full overflow-hidden rounded-full object-cover object-center" />
                                 </div>
 
                                 <div>
                                     <div class="mb-2 w-full max-w-[270px] overflow-hidden rounded-lg">
-                                        <img src="src/images/chat/chat.jpg" alt="chat" />
+                                        <img src="{{ asset('src/images/chat/chat.jpg') }}" alt="chat" />
                                     </div>
                                     <div class="max-w-max rounded-lg rounded-tl-sm bg-gray-100 px-3 py-2 dark:bg-white/5">
                                         <p class="text-sm text-gray-800 dark:text-white/90">
